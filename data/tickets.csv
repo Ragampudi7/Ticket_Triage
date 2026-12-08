@@ -1,0 +1,81 @@
+text,category
+I was charged twice for my subscription this month,billing
+Please refund the extra payment on my card,billing
+My invoice shows the wrong amount,billing
+Money got deducted but the order is not confirmed,billing
+How do I download last month's invoice,billing
+The discount coupon was not applied to my bill,billing
+I cancelled my plan but I am still being billed,billing
+My payment failed but the amount left my bank,billing
+Can I change my billing cycle to yearly,billing
+Refund has not arrived after ten days,billing
+Why is there an extra tax on my receipt,billing
+Update the GST number on my invoice,billing
+I want to switch from monthly to annual payment,billing
+UPI payment is stuck in pending state,billing
+You charged me after the free trial without warning,billing
+The price at checkout was higher than advertised,billing
+I need a receipt for reimbursement,billing
+Auto renewal took money without my permission,billing
+My credit was not added after recharge,billing
+Requesting a refund for the duplicate transaction,billing
+The app crashes whenever I open the dashboard,technical
+I get a 500 server error while uploading a file,technical
+The page keeps loading forever,technical
+Export to PDF button does nothing,technical
+The mobile app freezes on the splash screen,technical
+Notifications are not arriving on my phone,technical
+Search returns no results even for existing items,technical
+The website is very slow today,technical
+Images are not displaying properly,technical
+The video player shows a black screen,technical
+Sync between devices has stopped working,technical
+I see an error message when I click save,technical
+The latest update broke the dark mode,technical
+File upload gets stuck at ninety percent,technical
+The API is returning timeout errors,technical
+Charts on the report page are blank,technical
+The app drains my battery and hangs,technical
+Links in the menu lead to a not found page,technical
+Data disappears after I refresh the screen,technical
+Camera does not open inside the application,technical
+I forgot my password and cannot log in,account
+The OTP for login is not being received,account
+My account has been locked after several attempts,account
+How do I change my registered email address,account
+I want to delete my account permanently,account
+Someone else accessed my profile without permission,account
+The password reset link has expired,account
+Please update my phone number on the profile,account
+I cannot sign up because my email already exists,account
+How do I enable two factor authentication,account
+My username is displayed incorrectly,account
+Merge my two accounts into one,account
+I am logged out again and again,account
+Google sign in is not linking to my profile,account
+I need to verify my email but got no mail,account
+Change the display name on my account,account
+My account was suspended without any reason,account
+How can I recover a deactivated account,account
+Remove an old device from my login sessions,account
+I suspect my password was leaked,account
+My order has not been delivered yet,delivery
+The tracking status has not changed for five days,delivery
+I received the wrong item in the package,delivery
+The parcel arrived damaged and broken,delivery
+The courier marked it delivered but I got nothing,delivery
+Can I change my delivery address,delivery
+One item is missing from my shipment,delivery
+The delivery agent did not call me,delivery
+How long will shipping take to my city,delivery
+I want to reschedule the delivery slot,delivery
+The box was already opened when it arrived,delivery
+My package is showing at the wrong warehouse,delivery
+Express shipping was selected but it is late,delivery
+Please cancel the shipment before it is dispatched,delivery
+The product size sent does not match my order,delivery
+Where is my parcel right now,delivery
+Delivery was attempted when nobody was home,delivery
+The tracking number you sent is invalid,delivery
+I need the order before the weekend,delivery
+The courier left the package at another house,delivery
